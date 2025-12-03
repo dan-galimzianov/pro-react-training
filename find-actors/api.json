@@ -1,0 +1,504 @@
+{
+  "actors": [
+    {
+      "id": 1,
+      "name": "Leonardo DiCaprio",
+      "birthYear": 1974,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Leonardo+DiCaprio",
+      "biography": "American actor and film producer known for his work in biographical and period films.",
+      "awards": ["Oscar", "Golden Globe", "BAFTA"],
+      "famousMovies": ["Titanic", "Inception", "The Revenant", "The Wolf of Wall Street"]
+    },
+    {
+      "id": 2,
+      "name": "Meryl Streep",
+      "birthYear": 1949,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Meryl+Streep",
+      "biography": "American actress often described as the best actress of her generation.",
+      "awards": ["Oscar", "Golden Globe", "Emmy"],
+      "famousMovies": ["The Devil Wears Prada", "Sophie's Choice", "The Iron Lady", "Mamma Mia!"]
+    },
+    {
+      "id": 3,
+      "name": "Tom Hanks",
+      "birthYear": 1956,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Tom+Hanks",
+      "biography": "American actor and filmmaker known for his comedic and dramatic roles.",
+      "awards": ["Oscar", "Golden Globe", "Emmy"],
+      "famousMovies": ["Forrest Gump", "Cast Away", "Saving Private Ryan", "The Green Mile"]
+    },
+    {
+      "id": 4,
+      "name": "Cate Blanchett",
+      "birthYear": 1969,
+      "country": "Australia",
+      "photo": "https://via.placeholder.com/200x300?text=Cate+Blanchett",
+      "biography": "Australian actress and producer regarded as one of the finest actresses of her generation.",
+      "awards": ["Oscar", "Golden Globe", "BAFTA"],
+      "famousMovies": ["Blue Jasmine", "Carol", "Elizabeth", "The Lord of the Rings"]
+    },
+    {
+      "id": 5,
+      "name": "Denzel Washington",
+      "birthYear": 1954,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Denzel+Washington",
+      "biography": "American actor, director, and producer known for his powerful performances.",
+      "awards": ["Oscar", "Golden Globe", "Tony Award"],
+      "famousMovies": ["Training Day", "Malcolm X", "The Equalizer", "Fences"]
+    },
+    {
+      "id": 6,
+      "name": "Natalie Portman",
+      "birthYear": 1981,
+      "country": "Israel/USA",
+      "photo": "https://via.placeholder.com/200x300?text=Natalie+Portman",
+      "biography": "Israeli-American actress known for her versatile roles in both blockbusters and independent films.",
+      "awards": ["Oscar", "Golden Globe", "BAFTA"],
+      "famousMovies": ["Black Swan", "V for Vendetta", "Jackie", "Star Wars"]
+    },
+    {
+      "id": 7,
+      "name": "Robert De Niro",
+      "birthYear": 1943,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Robert+De+Niro",
+      "biography": "American actor and producer widely regarded as one of the greatest actors of all time.",
+      "awards": ["Oscar", "Golden Globe", "Cecil B. DeMille Award"],
+      "famousMovies": ["Taxi Driver", "The Godfather Part II", "Raging Bull", "Goodfellas"]
+    },
+    {
+      "id": 8,
+      "name": "Scarlett Johansson",
+      "birthYear": 1984,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Scarlett+Johansson",
+      "biography": "American actress and singer, one of the world's highest-paid actresses.",
+      "awards": ["BAFTA", "Tony Award"],
+      "famousMovies": ["Lost in Translation", "Marriage Story", "Black Widow", "Lucy"]
+    },
+    {
+      "id": 9,
+      "name": "Morgan Freeman",
+      "birthYear": 1937,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Morgan+Freeman",
+      "biography": "American actor and producer known for his distinctive deep voice and various roles.",
+      "awards": ["Oscar", "Golden Globe", "Screen Actors Guild Award"],
+      "famousMovies": ["The Shawshank Redemption", "Se7en", "Million Dollar Baby", "Bruce Almighty"]
+    },
+    {
+      "id": 10,
+      "name": "Emma Stone",
+      "birthYear": 1988,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Emma+Stone",
+      "biography": "American actress who has received various accolades including an Academy Award.",
+      "awards": ["Oscar", "Golden Globe", "BAFTA"],
+      "famousMovies": ["La La Land", "Easy A", "The Help", "Cruella"]
+    },
+    {
+      "id": 11,
+      "name": "Brad Pitt",
+      "birthYear": 1963,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Brad+Pitt",
+      "biography": "American actor and film producer who has received multiple awards and nominations.",
+      "awards": ["Oscar", "Golden Globe", "Screen Actors Guild Award"],
+      "famousMovies": ["Fight Club", "Once Upon a Time in Hollywood", "The Curious Case of Benjamin Button", "Ocean's Eleven"]
+    },
+    {
+      "id": 12,
+      "name": "Jennifer Lawrence",
+      "birthYear": 1990,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Jennifer+Lawrence",
+      "biography": "American actress known for her versatile roles in both action and dramatic films.",
+      "awards": ["Oscar", "Golden Globe", "BAFTA"],
+      "famousMovies": ["The Hunger Games", "Silver Linings Playbook", "American Hustle", "Joy"]
+    },
+    {
+      "id": 13,
+      "name": "Anthony Hopkins",
+      "birthYear": 1937,
+      "country": "UK",
+      "photo": "https://via.placeholder.com/200x300?text=Anthony+Hopkins",
+      "biography": "Welsh actor regarded as one of the greatest living actors.",
+      "awards": ["Oscar", "BAFTA", "Emmy"],
+      "famousMovies": ["The Silence of the Lambs", "The Father", "Thor", "The Remains of the Day"]
+    },
+    {
+      "id": 14,
+      "name": "Angelina Jolie",
+      "birthYear": 1975,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Angelina+Jolie",
+      "biography": "American actress, filmmaker, and humanitarian.",
+      "awards": ["Oscar", "Golden Globe", "Screen Actors Guild Award"],
+      "famousMovies": ["Girl, Interrupted", "Maleficent", "Mr. & Mrs. Smith", "Changeling"]
+    },
+    {
+      "id": 15,
+      "name": "Al Pacino",
+      "birthYear": 1940,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Al+Pacino",
+      "biography": "American actor considered one of the most influential actors of the 20th century.",
+      "awards": ["Oscar", "Tony Award", "Emmy"],
+      "famousMovies": ["The Godfather", "Scarface", "Heat", "Scent of a Woman"]
+    },
+    {
+      "id": 16,
+      "name": "Nicole Kidman",
+      "birthYear": 1967,
+      "country": "Australia/USA",
+      "photo": "https://via.placeholder.com/200x300?text=Nicole+Kidman",
+      "biography": "Australian-American actress and producer known for her work in various film and television productions.",
+      "awards": ["Oscar", "Emmy", "Golden Globe"],
+      "famousMovies": ["Moulin Rouge!", "The Hours", "Big Little Lies", "Eyes Wide Shut"]
+    },
+    {
+      "id": 17,
+      "name": "Christian Bale",
+      "birthYear": 1974,
+      "country": "UK",
+      "photo": "https://via.placeholder.com/200x300?text=Christian+Bale",
+      "biography": "English actor known for his intense method acting and physical transformations.",
+      "awards": ["Oscar", "Golden Globe", "Screen Actors Guild Award"],
+      "famousMovies": ["The Dark Knight", "American Psycho", "The Fighter", "Vice"]
+    },
+    {
+      "id": 18,
+      "name": "Julia Roberts",
+      "birthYear": 1967,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Julia+Roberts",
+      "biography": "American actress who became a Hollywood star in the 1990s.",
+      "awards": ["Oscar", "Golden Globe", "BAFTA"],
+      "famousMovies": ["Pretty Woman", "Erin Brockovich", "Notting Hill", "Ocean's Eleven"]
+    },
+    {
+      "id": 19,
+      "name": "Daniel Day-Lewis",
+      "birthYear": 1957,
+      "country": "UK",
+      "photo": "https://via.placeholder.com/200x300?text=Daniel+Day-Lewis",
+      "biography": "English retired actor known for his intense method acting approach.",
+      "awards": ["Oscar", "BAFTA", "Golden Globe"],
+      "famousMovies": ["There Will Be Blood", "Lincoln", "Gangs of New York", "My Left Foot"]
+    },
+    {
+      "id": 20,
+      "name": "Kate Winslet",
+      "birthYear": 1975,
+      "country": "UK",
+      "photo": "https://via.placeholder.com/200x300?text=Kate+Winslet",
+      "biography": "English actress known for her work in independent films and period dramas.",
+      "awards": ["Oscar", "Emmy", "Golden Globe"],
+      "famousMovies": ["Titanic", "Eternal Sunshine of the Spotless Mind", "The Reader", "Mare of Easttown"]
+    },
+    {
+      "id": 21,
+      "name": "Matthew McConaughey",
+      "birthYear": 1969,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Matthew+McConaughey",
+      "biography": "American actor known for his Southern drawl and diverse roles.",
+      "awards": ["Oscar", "Golden Globe", "Emmy"],
+      "famousMovies": ["Dallas Buyers Club", "Interstellar", "True Detective", "The Wolf of Wall Street"]
+    },
+    {
+      "id": 22,
+      "name": "Anne Hathaway",
+      "birthYear": 1982,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Anne+Hathaway",
+      "biography": "American actress known for her versatility and wide range of roles.",
+      "awards": ["Oscar", "Golden Globe", "Emmy"],
+      "famousMovies": ["Les Misérables", "The Devil Wears Prada", "Interstellar", "The Princess Diaries"]
+    },
+    {
+      "id": 23,
+      "name": "Johnny Depp",
+      "birthYear": 1963,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Johnny+Depp",
+      "biography": "American actor known for his eccentric and unconventional character choices.",
+      "awards": ["Golden Globe", "Screen Actors Guild Award"],
+      "famousMovies": ["Pirates of the Caribbean", "Edward Scissorhands", "Sweeney Todd", "Finding Neverland"]
+    },
+    {
+      "id": 24,
+      "name": "Charlize Theron",
+      "birthYear": 1975,
+      "country": "South Africa/USA",
+      "photo": "https://via.placeholder.com/200x300?text=Charlize+Theron",
+      "biography": "South African-American actress and producer known for her transformative roles.",
+      "awards": ["Oscar", "Golden Globe", "Screen Actors Guild Award"],
+      "famousMovies": ["Monster", "Mad Max: Fury Road", "Atomic Blonde", "The Italian Job"]
+    },
+    {
+      "id": 25,
+      "name": "Will Smith",
+      "birthYear": 1968,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Will+Smith",
+      "biography": "American actor and rapper who has enjoyed success in television, film, and music.",
+      "awards": ["Oscar", "Golden Globe", "Grammy"],
+      "famousMovies": ["Men in Black", "The Pursuit of Happyness", "King Richard", "I Am Legend"]
+    },
+    {
+      "id": 26,
+      "name": "Amy Adams",
+      "birthYear": 1974,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Amy+Adams",
+      "biography": "American actress known for her versatile roles in both comedic and dramatic films.",
+      "awards": ["Golden Globe", "BAFTA"],
+      "famousMovies": ["Arrival", "Enchanted", "American Hustle", "Sharp Objects"]
+    },
+    {
+      "id": 27,
+      "name": "Tom Cruise",
+      "birthYear": 1962,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Tom+Cruise",
+      "biography": "American actor and producer, one of the world's highest-paid actors.",
+      "awards": ["Golden Globe"],
+      "famousMovies": ["Top Gun", "Mission: Impossible series", "Jerry Maguire", "Rain Man"]
+    },
+    {
+      "id": 28,
+      "name": "Helen Mirren",
+      "birthYear": 1945,
+      "country": "UK",
+      "photo": "https://via.placeholder.com/200x300?text=Helen+Mirren",
+      "biography": "English actress with a career spanning over five decades.",
+      "awards": ["Oscar", "Emmy", "Tony Award"],
+      "famousMovies": ["The Queen", "Gosford Park", "RED", "The Last Station"]
+    },
+    {
+      "id": 29,
+      "name": "Ryan Gosling",
+      "birthYear": 1980,
+      "country": "Canada",
+      "photo": "https://via.placeholder.com/200x300?text=Ryan+Gosling",
+      "biography": "Canadian actor known for his roles in independent and mainstream films.",
+      "awards": ["Golden Globe"],
+      "famousMovies": ["La La Land", "Drive", "The Notebook", "Blade Runner 2049"]
+    },
+    {
+      "id": 30,
+      "name": "Reese Witherspoon",
+      "birthYear": 1976,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Reese+Witherspoon",
+      "biography": "American actress and producer known for her work in film and television.",
+      "awards": ["Oscar", "Golden Globe", "Emmy"],
+      "famousMovies": ["Legally Blonde", "Walk the Line", "Big Little Lies", "Wild"]
+    },
+    {
+      "id": 31,
+      "name": "Joaquin Phoenix",
+      "birthYear": 1974,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Joaquin+Phoenix",
+      "biography": "American actor known for his intense and unconventional roles.",
+      "awards": ["Oscar", "Golden Globe", "BAFTA"],
+      "famousMovies": ["Joker", "Her", "Walk the Line", "Gladiator"]
+    },
+    {
+      "id": 32,
+      "name": "Sandra Bullock",
+      "birthYear": 1964,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Sandra+Bullock",
+      "biography": "American actress and producer known for her work in romantic comedies and dramas.",
+      "awards": ["Oscar", "Golden Globe"],
+      "famousMovies": ["The Blind Side", "Gravity", "Speed", "Miss Congeniality"]
+    },
+    {
+      "id": 33,
+      "name": "Gary Oldman",
+      "birthYear": 1958,
+      "country": "UK",
+      "photo": "https://via.placeholder.com/200x300?text=Gary+Oldman",
+      "biography": "English actor known for his versatility and intense method acting.",
+      "awards": ["Oscar", "Golden Globe", "Screen Actors Guild Award"],
+      "famousMovies": ["Darkest Hour", "The Dark Knight", "Tinker Tailor Soldier Spy", "Sid and Nancy"]
+    },
+    {
+      "id": 34,
+      "name": "Viola Davis",
+      "birthYear": 1965,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Viola+Davis",
+      "biography": "American actress and producer, one of the few to achieve the Triple Crown of Acting.",
+      "awards": ["Oscar", "Emmy", "Tony Award"],
+      "famousMovies": ["Fences", "The Help", "How to Get Away with Murder", "Ma Rainey's Black Bottom"]
+    },
+    {
+      "id": 35,
+      "name": "Javier Bardem",
+      "birthYear": 1969,
+      "country": "Spain",
+      "photo": "https://via.placeholder.com/200x300?text=Javier+Bardem",
+      "biography": "Spanish actor known for his intense dramatic roles.",
+      "awards": ["Oscar", "Golden Globe", "BAFTA"],
+      "famousMovies": ["No Country for Old Men", "Skyfall", "Biutiful", "Before Night Falls"]
+    },
+    {
+      "id": 36,
+      "name": "Jessica Chastain",
+      "birthYear": 1977,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Jessica+Chastain",
+      "biography": "American actress and producer known for her roles in films with feminist themes.",
+      "awards": ["Oscar", "Golden Globe", "Screen Actors Guild Award"],
+      "famousMovies": ["The Eyes of Tammy Faye", "Zero Dark Thirty", "The Help", "Interstellar"]
+    },
+    {
+      "id": 37,
+      "name": "Samuel L. Jackson",
+      "birthYear": 1948,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Samuel+L+Jackson",
+      "biography": "American actor and producer, one of the most widely recognized actors of his generation.",
+      "awards": ["BAFTA", "Honorary Oscar"],
+      "famousMovies": ["Pulp Fiction", "The Avengers", "Django Unchained", "Jackie Brown"]
+    },
+    {
+      "id": 38,
+      "name": "Marion Cotillard",
+      "birthYear": 1975,
+      "country": "France",
+      "photo": "https://via.placeholder.com/200x300?text=Marion+Cotillard",
+      "biography": "French actress known for her work in French and American cinema.",
+      "awards": ["Oscar", "Golden Globe", "BAFTA"],
+      "famousMovies": ["La Vie en Rose", "Inception", "Midnight in Paris", "The Dark Knight Rises"]
+    },
+    {
+      "id": 39,
+      "name": "Hugh Jackman",
+      "birthYear": 1968,
+      "country": "Australia",
+      "photo": "https://via.placeholder.com/200x300?text=Hugh+Jackman",
+      "biography": "Australian actor known for his versatility in film, musical theatre, and television.",
+      "awards": ["Golden Globe", "Emmy", "Tony Award"],
+      "famousMovies": ["X-Men series", "Les Misérables", "The Greatest Showman", "Logan"]
+    },
+    {
+      "id": 40,
+      "name": "Lupita Nyong'o",
+      "birthYear": 1983,
+      "country": "Kenya/Mexico",
+      "photo": "https://via.placeholder.com/200x300?text=Lupita+Nyongo",
+      "biography": "Kenyan-Mexican actress known for her powerful performances.",
+      "awards": ["Oscar", "Screen Actors Guild Award"],
+      "famousMovies": ["12 Years a Slave", "Us", "Black Panther", "Little Monsters"]
+    },
+    {
+      "id": 41,
+      "name": "Benedict Cumberbatch",
+      "birthYear": 1976,
+      "country": "UK",
+      "photo": "https://via.placeholder.com/200x300?text=Benedict+Cumberbatch",
+      "biography": "English actor known for his work in film and television.",
+      "awards": ["Emmy", "BAFTA"],
+      "famousMovies": ["The Imitation Game", "Doctor Strange", "Sherlock", "The Power of the Dog"]
+    },
+    {
+      "id": 42,
+      "name": "Rachel McAdams",
+      "birthYear": 1978,
+      "country": "Canada",
+      "photo": "https://via.placeholder.com/200x300?text=Rachel+McAdams",
+      "biography": "Canadian actress known for her work in romantic comedies and dramas.",
+      "awards": ["Screen Actors Guild Award"],
+      "famousMovies": ["The Notebook", "Spotlight", "Mean Girls", "Midnight in Paris"]
+    },
+    {
+      "id": 43,
+      "name": "Idris Elba",
+      "birthYear": 1972,
+      "country": "UK",
+      "photo": "https://via.placeholder.com/200x300?text=Idris+Elba",
+      "biography": "English actor known for his roles in television and film.",
+      "awards": ["Golden Globe", "Screen Actors Guild Award"],
+      "famousMovies": ["Luther", "The Wire", "Beasts of No Nation", "Thor"]
+    },
+    {
+      "id": 44,
+      "name": "Emily Blunt",
+      "birthYear": 1983,
+      "country": "UK",
+      "photo": "https://via.placeholder.com/200x300?text=Emily+Blunt",
+      "biography": "English actress known for her versatility in both dramatic and comedic roles.",
+      "awards": ["Golden Globe", "Screen Actors Guild Award"],
+      "famousMovies": ["A Quiet Place", "Mary Poppins Returns", "Edge of Tomorrow", "The Devil Wears Prada"]
+    },
+    {
+      "id": 45,
+      "name": "Jake Gyllenhaal",
+      "birthYear": 1980,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Jake+Gyllenhaal",
+      "biography": "American actor known for his roles in psychological thrillers and dramas.",
+      "awards": ["BAFTA"],
+      "famousMovies": ["Nightcrawler", "Brokeback Mountain", "Prisoners", "Zodiac"]
+    },
+    {
+      "id": 46,
+      "name": "Penélope Cruz",
+      "birthYear": 1974,
+      "country": "Spain",
+      "photo": "https://via.placeholder.com/200x300?text=Penelope+Cruz",
+      "biography": "Spanish actress known for her work in Spanish and English language films.",
+      "awards": ["Oscar", "Golden Globe", "BAFTA"],
+      "famousMovies": ["Vicky Cristina Barcelona", "Volver", "Nine", "Blow"]
+    },
+    {
+      "id": 47,
+      "name": "Michael Fassbender",
+      "birthYear": 1977,
+      "country": "Ireland/Germany",
+      "photo": "https://via.placeholder.com/200x300?text=Michael+Fassbender",
+      "biography": "Irish-German actor known for his intense and transformative performances.",
+      "awards": [],
+      "famousMovies": ["12 Years a Slave", "X-Men series", "Steve Jobs", "Shame"]
+    },
+    {
+      "id": 48,
+      "name": "Tilda Swinton",
+      "birthYear": 1960,
+      "country": "UK",
+      "photo": "https://via.placeholder.com/200x300?text=Tilda+Swinton",
+      "biography": "British actress known for her roles in independent and experimental films.",
+      "awards": ["Oscar", "BAFTA"],
+      "famousMovies": ["Michael Clayton", "We Need to Talk About Kevin", "Doctor Strange", "The Grand Budapest Hotel"]
+    },
+    {
+      "id": 49,
+      "name": "Mark Ruffalo",
+      "birthYear": 1967,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Mark+Ruffalo",
+      "biography": "American actor known for his work in both independent and mainstream films.",
+      "awards": ["Emmy", "Screen Actors Guild Award"],
+      "famousMovies": ["Spotlight", "The Avengers", "Shutter Island", "Foxcatcher"]
+    },
+    {
+      "id": 50,
+      "name": "Zoe Saldana",
+      "birthYear": 1978,
+      "country": "USA",
+      "photo": "https://via.placeholder.com/200x300?text=Zoe+Saldana",
+      "biography": "American actress known for her roles in science fiction franchises.",
+      "awards": ["Screen Actors Guild Award"],
+      "famousMovies": ["Avatar", "Guardians of the Galaxy", "Star Trek", "Colombiana"]
+    }
+  ]
+}
