@@ -1,0 +1,12 @@
+{
+  "name": "find-actors-api",
+  "version": "1.0.0",
+  "description": "JSON Server API для тренажёра поиска актёров",
+  "scripts": {
+    "server": "json-server --watch db.json --port 3001",
+    "server:delay": "json-server --watch db.json --port 3001 --delay 500"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}
